@@ -56,7 +56,7 @@ export function ResumeDocument() {
         <p>{resume.languages}</p>
       </section>
       <section>
-        <h3>University teams</h3>
+        <h3>Experience</h3>
         {resume.experience.map((item) => (
           <div className="resume-project" key={item.name}>
             <div className="resume-entry-head">
@@ -81,7 +81,7 @@ export function ResumeSection({ onOpen }) {
     <section id="resume" className="resume-section section-pad" data-section>
       <div className="resume-section-copy">
         <h2>Curriculum vitae</h2>
-        <p>My degree, projects, and work with the DRAFT and Squadra Corse student teams.</p>
+        <p>My degree, projects, part-time work at CTTI, and university team experience.</p>
         <div className="resume-actions">
           <a className="solid-button" href={cvUrl} download>
             Download CV <span>↓</span>

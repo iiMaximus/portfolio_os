@@ -43,7 +43,7 @@ The main models live in `src/models/`; standalone object viewers and the shared 
 
 ## CV and profile
 
-The profile leads with third-year Mechanical Engineering at Politecnico di Torino and expected graduation in July 2027. The user supplied the drone design, manufacture, assembly, and initial-flight history; the Lychee/Absorb development roles; and the DRAFT/Squadra Corse experience. Aerospace remains a personal interest. No grade average, unmeasured drone performance, or estimated app usage/revenue is published.
+The profile leads with third-year Mechanical Engineering at Politecnico di Torino and expected graduation in July 2027. The user supplied the drone design, manufacture, assembly, and initial-flight history; the Lychee/Absorb development roles; and the DRAFT/Squadra Corse experience. It also includes part-time employment at CTTI as a Junior Expert from May 2026, researching funding programmes and carrying out preliminary analysis of start-ups and project ideas. Aerospace remains a personal interest. No grade average, unmeasured drone performance, or estimated app usage/revenue is published.
 
 `public/resume/Maksym-CV-2026.pdf` is the approved one-page CV, published unchanged. `Maksym-CV-2026.webp` is its rendered preview. `src/resumeData.json` mirrors the approved CV for the accessible text reader and About section. All current CV links, including the restored desktop, use this PDF. The contact section links to email and LinkedIn.
 

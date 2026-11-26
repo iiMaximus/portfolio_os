@@ -1,6 +1,7 @@
 import resume from "../resumeData.json";
 
-const teamUrls = {
+const experienceUrls = {
+  "CTTI": "https://ctt-innovations.eu/",
   "Squadra Corse PoliTO": "https://www.squadracorsepolito.com/",
   "DRAFT PoliTO": "https://www.draftpolito.it/",
 };
@@ -54,7 +55,7 @@ export default function AboutSection() {
       </div>
       <div className="experience-block">
         <div className="experience-heading">
-          <h3>University teams</h3>
+          <h3>Work and university teams</h3>
         </div>
         <div className="experience-entries">
           {resume.experience.map((item) => (
@@ -64,7 +65,7 @@ export default function AboutSection() {
                 <span>{item.role}</span>
               </div>
               <h3>
-                <a href={teamUrls[item.name]} target="_blank" rel="noreferrer">
+                <a href={experienceUrls[item.name]} target="_blank" rel="noreferrer">
                   {item.name} <span aria-hidden="true">↗</span>
                 </a>
               </h3>
